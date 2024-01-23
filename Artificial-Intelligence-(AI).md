@@ -12,4 +12,5 @@ Artificially intelligent systems can perform tasks commonly associated with huma
 
 AI technology is widely used throughout industry, government, and science. Some high-profile applications are: advanced web search engines (e.g., Google Search), recommendation systems (used by YouTube, Amazon, and Netflix), understanding human speech (such as Google Assistant, Siri, and Alexa), self-driving cars (e.g., Waymo), generative and creative tools ([ChatGPT and AI art), and superhuman play and analysis in strategy games (such as chess and Go).
 
+# 
 Written by Rodas. G
