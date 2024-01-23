@@ -9,3 +9,6 @@ As a scientific endeavor, machine learning grew out of the quest for artificial 
 # Understanding AI in Machine Learning
 
 Artificially intelligent systems can perform tasks commonly associated with human cognitive functions such as interpreting speech, playing games and identifying patterns. They typically learn how to do so by processing massive amounts of data, looking for patterns to model in their own decision-making. In many cases, humans will supervise an AI’s learning process, reinforcing good decisions and discouraging bad ones. But some AI systems are designed to learn without supervision for instance, by playing a video game over and over until they eventually figure out the rules and how to win.
+
+# 
+Principe Ndondo
